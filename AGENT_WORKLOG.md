@@ -26,3 +26,10 @@
 - Tests/checks: Text-only verification; repository scripts, build checks, and test suites were not run.
 - Result: Governance additions only; no conceptual document or historical record content changed.
 - Unresolved questions and risks: Independent review remains unperformed. These instructions do not themselves add an automated enforcement gate or establish that old commits or other branches are free of sensitive content.
+
+## 2026-12-04 - Plain-language README introduction
+
+- Agent-assisted edit: revised only the opening paragraph of `README.md` for first-time readers.
+- Review: independent editorial review checked clarity, claim scope, and unnecessary disclosure. Wording was kept within the existing public scope.
+- Checks: the existing worklog text was preserved; only this entry was appended. No code, workflows, or conceptual specification changed. No runtime tests were applicable.
+- Scope: this edit does not establish validation, adoption, or a change in status.
